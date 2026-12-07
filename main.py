@@ -11,7 +11,7 @@ def job():
     import requests
     from insert_into_db import insertIntoDb
 
-    response = requests.get('https://api.openweathermap.org/data/2.5/weather?lat=27.7055&lon=85.3440&units=metric&appid=app_id')
+    response = requests.get(f'https://api.openweathermap.org/data/2.5/weather?lat=27.7055&lon=85.3440&units=metric&appid={os.getenv("OPENWEATHER_API_KEY")}')
 
     response_data = response.json()
 

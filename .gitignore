@@ -1,2 +1,7 @@
 .env
 insert_into_db_try.py
+__pycache__/
+*.pyc
+.vscode/
+venv/
+.venv/
