@@ -7,9 +7,9 @@ load_dotenv()
 # Gets the version
 
 conn = snowflake.connector.connect(
-    user='SAMMMOW',
+    user=os.getenv("SNOWFLAKE_USER"),
     password=os.getenv("snowflake_pw"),
-    account='QRCZTZF-OY82487'
+    account=os.getenv("SNOWFLAKE_ACCOUNT")
     )
 cs = conn.cursor()  
 

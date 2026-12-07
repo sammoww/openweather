@@ -9,9 +9,9 @@ def insertIntoDb(time_today, max_temp, min_temp, humidity):
 
     print(time_today, max_temp, min_temp, humidity)
     conn = snowflake.connector.connect(
-        user='SAMMMOW',
+        user=os.getenv("SNOWFLAKE_USER"),
         password=os.getenv("snowflake_pw"),
-        account='QRCZTZF-OY82487'
+        account=os.getenv("SNOWFLAKE_ACCOUNT")
         )
     
     conn.cursor().execute("USE DATABASE testdb")
